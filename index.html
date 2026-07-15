@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ERP Foundation Suite™ — Executive Product Profile v2.0 (Arabic)</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#F6F8FB;
+      --panel:#FFFFFF;
+      --ink:#0E2136;
+      --muted:#6E7F92;
+      --accent:#12213D;
+      --gold:#B8863B;
+      --line:#E6EBF0;
+      --mono:'Noto Sans Arabic',sans-serif;
+      --display:'Space Grotesk',sans-serif;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{font-family:var(--mono);font-size:16px;scroll-behavior:smooth}
+    body{background:var(--bg);color:var(--ink);line-height:1.75;padding-bottom:60px}
+
+    /* Full-width blue bands */
+    .band {
+      width:100%;
+      background:linear-gradient(160deg,#091423 0%, #16324a 100%);
+      color:#fff;
+    }
+
+    /* Centered content container */
+    .wrap{max-width:1180px;margin:0 auto;padding:48px;position:relative;z-index:2}
+
+    /* Header improvements */
+    .header {
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:18px;
+      padding:28px 0;
+    }
+
+    .brand {
+      display:flex;
+      align-items:center;
+      gap:16px;
+    }
+
+    .logo {
+      width:72px;
+      height:72px;
+      background:rgba(255,255,255,0.06);
+      border-radius:12px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:700;
+      font-family:var(--display);
+      color:var(--gold);
+      box-shadow:0 6px 20px rgba(0,0,0,.12);
+    }
+
+    .brand-text {
+      line-height:1;
+      text-align:right;
+    }
+
+    .brand-text h1{
+      font-family:var(--display);
+      font-size:22px;
+      margin-bottom:2px;
+    }
+
+    .brand-text p{
+      font-size:13px;
+      color:#d7dbe3;
+      margin:0;
+    }
+
+    .header-cta {
+      display:flex;
+      gap:10px;
+      align-items:center;
+    }
+
+    .header-cta a{
+      display:inline-block;
+      padding:10px 16px;
+      border-radius:8px;
+      text-decoration:none;
+      font-weight:600;
+      font-family:var(--mono);
+      font-size:14px;
+    }
+
+    .btn-demo{background:#B8863B;color:#091423}
+    .btn-contact{background:rgba(255,255,255,0.08);color:#fff;border:1px solid rgba(255,255,255,0.06)}
+
+    /* Cover (hero) */
+    .cover {
+      padding:48px;
+      border-radius:12px;
+      text-align:center;
+      margin-top:8px;
+      box-shadow:0 12px 40px rgba(0,0,0,.12);
+    }
+
+    .cover .small{font-family:var(--mono);letter-spacing:.35em;color:var(--gold);font-size:12px;margin-bottom:12px}
+    .cover h1{font-family:var(--display);font-size:44px;margin-bottom:6px}
+    .cover h2{font-weight:400;font-size:20px;color:#d7dbe3;margin-bottom:12px}
+    .cover p{max-width:820px;margin:0 auto;color:#d2d8e2;font-size:17px}
+
+    .version{margin-top:18px;font-size:12px;color:#c7d0db;letter-spacing:.18em;font-weight:600}
+
+    /* Sections */
+    section{background:var(--panel);border-radius:10px;padding:34px;margin-top:28px;border:1px solid var(--line)}
+    .eyebrow{color:var(--gold);font-weight:700;font-size:12px;letter-spacing:.18em;margin-bottom:10px;text-transform:uppercase}
+    .title{font-family:var(--display);font-size:28px;color:var(--accent);margin-bottom:10px}
+    .subtitle{color:var(--muted);margin-bottom:18px;font-size:15px}
+    p{margin-bottom:14px;color:var(--ink);font-size:15px;text-align:justify}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:18px}
+    .box{background:#fff;border-radius:10px;padding:18px;border:1px solid var(--line)}
+    .box h3{font-size:18px;color:var(--accent);margin-bottom:8px}
+    .stat{font-size:40px;color:var(--gold);font-weight:700;margin-bottom:6px}
+    table{width:100%;border-collapse:collapse;margin-top:12px}
+    th, td{padding:12px;text-align:right;border-bottom:1px solid var(--line);font-size:14px}
+    th{background:var(--accent);color:#fff;font-weight:600;text-align:right}
+    .card{padding:18px;border-radius:10px;background:#fff;border:1px solid var(--line);margin-top:18px}
+
+    /* Footer improvements */
+    .footer-inner{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:18px;
+      max-width:1180px;
+      margin:0 auto;
+      padding:28px 48px;
+    }
+
+    .footer-left{max-width:60%}
+    .footer-left h2{font-family:var(--display);margin-bottom:6px}
+    .footer-left p{color:#d4d9e1;margin:0}
+
+    .footer-cta{
+      display:flex;
+      gap:12px;
+      align-items:center;
+    }
+
+    .footer-cta a{
+      padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:600;color:#fff;background:#B8863B
+    }
+
+    /* Responsive */
+    @media(max-width:900px){
+      .header{flex-direction:column;align-items:center;text-align:center}
+      .brand-text{text-align:center}
+      .footer-inner{flex-direction:column;align-items:center;text-align:center}
+      .footer-left{max-width:100%}
+    }
+
+    @media print{
+      .band{background:#fff}
+      .cta, .header-cta a, .footer-cta a{display:none}
+    }
+
+    a:focus{outline:3px solid rgba(255,255,255,.08);border-radius:6px}
+  </style>
+</head>
+<body>
+
+  <!-- Header band (full width blue background) -->
+  <div class="band" role="banner" aria-label="Header band">
+    <div class="wrap" style="padding-top:18px;padding-bottom:18px;">
+      <header class="header" role="navigation" aria-label="Main navigation">
+        <div class="brand" aria-hidden="false">
+          <div class="logo" aria-hidden="true">EFS</div>
+          <div class="brand-text">
+            <h1>ERP Foundation Suite™</h1>
+            <p>PRE-IMPLEMENTATION DATA CERTIFICATION PLATFORM</p>
+          </div>
+        </div>
+
+        <div class="header-cta" role="group" aria-label="Header actions">
+          <a class="btn-demo" href="mailto:romanyfayek9@gmail.com" title="Schedule a demo">Schedule a demo</a>
+          <a class="btn-contact" href="https://https://romanyfayek9-sudo.github.io/erp-demo-suite/" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </header>
+
+      <div class="cover" role="region" aria-label="Hero">
+        <div class="small">PRE-IMPLEMENTATION DATA CERTIFICATION PLATFORM</div>
+        <h1>ERP Foundation Suite™</h1>
+        <h2>Executive Product Profile</h2>
+        <p>Build Trust Before Go-Live</p>
+        <div class="version">VERSION 2.0 • JULY 2026</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main content (Arabic sections 1–15) -->
+  <main class="wrap" role="main" aria-label="Main content">
+
+    <!-- SECTION 01 -->
+    <section>
+      <div class="eyebrow">القسم 01</div>
+      <h2 class="title">الملخص التنفيذي</h2>
+      <p class="subtitle">منصة أساسية تبني الثقة قبل بدء تشغيل نظام ERP</p>
+
+      <p>معظم إخفاقات تنفيذ أنظمة ERP لا تنتج عن البرمجيات نفسها، بل عن بيانات رئيسية ضعيفة، أرصدة افتتاحية غير دقيقة، منتجات مكررة، هياكل مستودعات غير متسقة، وغياب عملية محكومة لتوثيق البيانات.</p>
+
+      <p><strong>ERP Foundation Suite (EFS)</strong> هي منصة مستقلة قبل التنفيذ تهدف لحل هذه المشكلة قبل أن يستقبل نظام ERP أي سجل. بدلاً من تنظيف الجداول يدوياً، توفر EFS سير عمل محكوم حيث يتم مسح كل بند مخزني، مطابقته، التحقق منه، مراجعته، تسعيره، اعتماده، ثم تصديره في حزمة ترحيل قابلة للتدقيق.</p>
+
+      <div class="grid">
+        <div class="box">
+          <div class="stat">22</div>
+          <h3>شاشات تفاعلية</h3>
+          <p>واجهات تسويقية وتشغيلية وإدارية متجاوبة.</p>
+        </div>
+
+        <div class="box">
+          <div class="stat">9</div>
+          <h3>مراحل الاعتماد</h3>
+          <p>سير عمل محكوم من المسح حتى التصدير المعتمد.</p>
+        </div>
+
+        <div class="box">
+          <div class="stat">13</div>
+          <h3>مخازن بيانات محكومة</h3>
+          <p>جداول Google منظمة تعمل كأساس بيانات مؤسسي آمن.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02 -->
+    <section>
+      <div class="eyebrow">القسم 02</div>
+      <h2 class="title">تحدي نظم ERP عالمياً</h2>
+      <p class="subtitle">نادرًا ما تفشل المؤسسات بسبب التكنولوجيا؛ تفشل بسبب ترحيل بيانات غير موثوقة.</p>
+
+      <p>قبل كل تنفيذ ERP عادةً ما يسود الفوضى: جداول متعددة، هياكل مستودعات مختلفة، أرقام بنود مكررة، أرصدة افتتاحية مجهولة، غياب سجل الاعتماد، وعدم وجود مالك للبيانات الرئيسية.</p>
+
+      <div class="card">
+        <h3>مشكلات نموذجية قبل بدء التشغيل</h3>
+        <table>
+          <tr><th>التحدي</th><th>الأثر على العمل</th></tr>
+          <tr><td>تكرار رموز الأصناف</td><td>رموز مختلفة لنفس المنتج المادي.</td></tr>
+          <tr><td>الأرصدة الافتتاحية</td><td>القيم المالية لا يمكن تتبعها إلى المخزون الفعلي.</td></tr>
+          <tr><td>الاعتماد على الجداول</td><td>معلومات حرجة موجودة داخل ملفات Excel فردية.</td></tr>
+          <tr><td>هيكل المستودع</td><td>المواقع الفعلية لا تطابق المواقع الرقمية.</td></tr>
+          <tr><td>غياب سجل الاعتماد</td><td>لا أحد يعرف من اعتمد البيانات النهائية.</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 03 -->
+    <section>
+      <div class="eyebrow">القسم 03</div>
+      <h2 class="title">لماذا تفشل مشاريع ERP</h2>
+      <p class="subtitle">البرمجيات نادراً ما تكون المشكلة؛ الأساس هو السبب.</p>
+
+      <p>تظهر الخبرة الصناعية أن المؤسسات تقلل من الجهد المطلوب لإعداد بيانات موثوقة. بدلاً من حوكمة البيانات الرئيسية أولاً، يبدأون في تكوين وحدات ERP مباشرة. نتيجة لذلك، يصبح النظام وسيلة أسرع لمعالجة معلومات غير صحيحة.</p>
+
+      <div class="grid">
+        <div class="box">
+          <h3>تكرار البيانات الرئيسية</h3>
+          <p>المنتجات تظهر بأسماء وأكواد ووصف متعددة، مما يجعل المصالحة مستحيلة.</p>
+        </div>
+
+        <div class="box">
+          <h3>غياب طبقة التحقق</h3>
+          <p>معلومات المسح الخام تصل إلى ERP دون تحقق منهجى.</p>
+        </div>
+
+        <div class="box">
+          <h3>غياب الحوكمة</h3>
+          <p>بدون اعتمادات وسجلات تدقيق ومالكين، يفقد المستخدمون الثقة.</p>
+        </div>
+
+        <div class="box">
+          <h3>عدم اليقين في التسعير</h3>
+          <p>المالية تستلم مخزوناً بدون سياسة تقييم معتمدة، مما يخلق مخاطر محاسبية قبل بدء التشغيل.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>فلسفة EFS</h3>
+        <p style="text-align:center;font-weight:700;color:var(--accent)">لا تهاجر مشاكلك. اعتمدها أولاً.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 04 -->
+    <section>
+      <div class="eyebrow">القسم 04</div>
+      <h2 class="title">منهجية ERP Foundation</h2>
+      <p class="subtitle">خط أنابيب اعتماد مكوّن من تسع مراحل يحول الواقع المادي للمستودع إلى بيانات جاهزة للـ ERP.</p>
+
+      <div class="card">
+        <h3 style="margin-bottom:12px">التسع مراحل للاعتماد</h3>
+        <table>
+          <tr><th width="70">المرحلة</th><th width="220">العملية</th><th>الغرض التجاري</th></tr>
+          <tr><td>01</td><td><strong>المسح</strong></td><td>التقاط المخزون الفعلي كما هو داخل المستودع. لا افتراضات، لا تصحيحات تلقائية.</td></tr>
+          <tr><td>02</td><td><strong>مطابقة بالذكاء الاصطناعي</strong></td><td>محرك المطابقة يقارن الوصف الخام مع كتالوج الأصناف ويقترح المرشح الأكثر احتمالاً مع درجات ثقة.</td></tr>
+          <tr><td>03</td><td><strong>مراجعة المشرف</strong></td><td>المطابقات منخفضة الثقة تراجع من قبل مشرف معتمد للموافقة أو التصحيح.</td></tr>
+          <tr><td>04</td><td><strong>حوكمة كتالوج الأصناف</strong></td><td>مصدر واحد موثوق للبيانات الرئيسية، مع إدارة دورة الحياة.</td></tr>
+          <tr><td>05</td><td><strong>مركز التحقق</strong></td><td>كشف التكرارات، المواقع المختلطة، البيانات الناقصة قبل الترحيل.</td></tr>
+          <tr><td>06</td><td><strong>تعيين التكلفة</strong></td><td>المالية تحدد سياسة تقييم الأرصدة الافتتاحية المعتمدة.</td></tr>
+          <tr><td>07</td><td><strong>دفعة الترحيل</strong></td><td>تجميد السجلات المعتمدة في لقطة غير قابلة للتغيير.</td></tr>
+          <tr><td>08</td><td><strong>اعتماد المالية</strong></td><td>الموافقة النهائية قبل ترحيل الأرصدة.</td></tr>
+          <tr><td>09</td><td><strong>التصدير المعتمد</strong></td><td>إنشاء حزمة جاهزة للاستيراد إلى أي ERP مستهدف.</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 05 -->
+    <section>
+      <div class="eyebrow">القسم 05</div>
+      <h2 class="title">داخل سير الاعتماد</h2>
+      <p class="subtitle">كل مرحلة تهدف لإزالة عدم اليقين قبل بدء التشغيل.</p>
+
+      <div class="grid">
+        <div class="box">
+          <h3>📦 المسح</h3>
+          <p>المشغلون يلتقطون المنتجات كما هي فعلياً؛ النظام يقبل الوصف الخام دون تعديل لضمان عدم فقدان أي معلومات في المرحلة الأولى.</p>
+        </div>
+
+        <div class="box">
+          <h3>🤖 مطابقة بالذكاء الاصطناعي</h3>
+          <p>محرك المطابقة يبحث في كتالوج الأصناف باستخدام تشابه الكلمات، مقارنة الرموز، ودرجات الثقة. يقدم اقتراحات بدلاً من اتخاذ قرار تلقائي.</p>
+        </div>
+
+        <div class="box">
+          <h3>👨‍💼 مراجعة المشرف</h3>
+          <p>الخبرة البشرية إلزامية؛ المشرفون يتحققون من اقتراحات الذكاء الاصطناعي ويعتمدون أو يصححون أو ينشئون منتجات جديدة عند الحاجة.</p>
+        </div>
+
+        <div class="box">
+          <h3>📚 كتالوج الأصناف</h3>
+          <p>كل منتج معتمد يصبح جزءًا من الكتالوج المؤسسي المحكوم، مع دعم البحث، التحكم في النسخ، والاستيراد/التصدير.</p>
+        </div>
+
+        <div class="box">
+          <h3>✔ مركز التحقق</h3>
+          <p>قواعد تحقق تضمن سلامة البيانات: كشف التكرارات، المواقع المختلطة، انخفاض الثقة، نقص التكلفة، والبيانات غير المكتملة.</p>
+        </div>
+
+        <div class="box">
+          <h3>💰 تعيين التكلفة</h3>
+          <p>المالية تختار سياسة التقييم الرسمية (تكلفة افتتاحية، آخر تكلفة شراء، متوسط مرجح، تكلفة يدوية معتمدة).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 06 -->
+    <section>
+      <div class="eyebrow">القسم 06</div>
+      <h2 class="title">دفعة الترحيل غير القابلة للتغيير</h2>
+      <p class="subtitle">البوابة النهائية قبل تكامل الـ ERP.</p>
+
+      <p>عندما تُحل كل قضايا التحقق وتوافق المالية على التقييم، تنشئ EFS دفعة ترحيل. لا تقرأ دفعة الترحيل بيانات حية مرة أخرى؛ بل تخزن لقطة دائمة لكل سجل معتمد، مما يضمن أن الأرقام المعتمدة اليوم هي نفسها المصدرة غداً.</p>
+
+      <div class="card">
+        <h3>دورة حياة دفعة الترحيل</h3>
+        <table>
+          <tr><th>الحالة</th><th>الوصف</th></tr>
+          <tr><td>مسودة</td><td>السجلات لا تزال قيد الجمع.</td></tr>
+          <tr><td>جاهز</td><td>اكتملت عمليات التحقق بنجاح.</td></tr>
+          <tr><td>معتمد</td><td>المالية توقع على الدفعة.</td></tr>
+          <tr><td>مرحل</td><td>تم تصدير الأرصدة الافتتاحية بنجاح؛ الدفعة تصبح للقراءة فقط.</td></tr>
+        </table>
+      </div>
+
+      <p>توفر هذه البنية الثابتة تتبعاً كاملاً، امتثالاً تنظيمياً، وثقة أثناء بدء تشغيل الـ ERP.</p>
+    </section>
+
+    <!-- SECTION 07 -->
+    <section>
+      <div class="eyebrow">القسم 07</div>
+      <h2 class="title">بنية المنصة</h2>
+      <p class="subtitle">مصممة حول مبدأ واحد: <strong>موزع واحد. حقيقة واحدة. صفر وصول مباشر للقاعدة.</strong></p>
+
+      <div class="card">
+        <h3>بنية المؤسسة</h3>
+        <table>
+          <tr><th width="220">الطبقة</th><th>الوصف</th></tr>
+          <tr><td>طبقة العرض</td><td>22 واجهة HTML متجاوبة بدعم ثنائي اللغة (إنجليزي/عربي) وتخطيط RTL.</td></tr>
+          <tr><td>طبقة الجسر</td><td>جسر غير متزامن يلف google.script.run ويعرض واجهة EFS موحدة لكل صفحة.</td></tr>
+          <tr><td>طبقة التطبيق</td><td>موزع واحد (_dispatchAction) يدير كل معاملة تجارية؛ لا منطق تجاري مكرر على العميل.</td></tr>
+          <tr><td>طبقة الأمان</td><td>RBAC، تحقق على الخادم، سجلات تدقيق، وفرض أذونات.</td></tr>
+          <tr><td>طبقة البيانات</td><td>جداول Google محكومة تعمل كمخازن بيانات مؤسسية منظمة.</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 08 -->
+    <section>
+      <div class="eyebrow">القسم 08</div>
+      <h2 class="title">الأمن والحوكمة</h2>
+      <p class="subtitle">أمن المؤسسة يبدأ قبل تنفيذ أي منطق تجاري.</p>
+
+      <div class="grid">
+        <div class="box">
+          <h3>التحكم في الوصول حسب الدور</h3>
+          <p>كل إجراء يمر عبر <strong>requirePermission()</strong> قبل التنفيذ. الأذونات مفروضة على الخادم، وليس في المتصفح.</p>
+        </div>
+
+        <div class="box">
+          <h3>التحقق على الخادم</h3>
+          <p>الطلبات الواردة تتحقق من الحقول المطلوبة، أنواع البيانات، النطاقات، وقواعد العمل. الطلبات غير الصالحة لا تصل إلى قاعدة البيانات.</p>
+        </div>
+
+        <div class="box">
+          <h3>سجل التدقيق</h3>
+          <p>كل عملية كتابة تسجل: المستخدم، الطابع الزمني، الإجراء، الكيان المتأثر، القيمة السابقة، القيمة الجديدة، والنتيجة. سجل التدقيق غير قابل للتغيير.</p>
+        </div>
+
+        <div class="box">
+          <h3>افتراضات أمان افتراضية</h3>
+          <p>المستخدمون المجهولون يصبحون <strong>مشاهد</strong>. الإجراءات المجهولة مرفوضة. لا شيء ينفذ بدون تفويض.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 09 -->
+    <section>
+      <div class="eyebrow">القسم 09</div>
+      <h2 class="title">محركات المؤسسة</h2>
+      <p class="subtitle">كل محرك يملك مسؤولية تجارية واحدة. معاً تشكل منصة جاهزة للـ ERP.</p>
+
+      <table>
+        <tr><th>المحرك</th><th>المسؤولية التجارية</th></tr>
+        <tr><td>محرك المطابقة بالذكاء الاصطناعي</td><td>مطابقة الأوصاف مع كتالوج الأصناف وإنتاج اقتراحات مرتبة مع درجات ثقة.</td></tr>
+        <tr><td>محرك التحقق</td><td>كشف التكرارات، المواقع المختلطة، التكاليف المفقودة، والسجلات غير المحلولة.</td></tr>
+        <tr><td>محرك المشرف</td><td>توجيه السجلات غير المؤكدة للموافقة البشرية.</td></tr>
+        <tr><td>محرك تسعير المالية</td><td>التحكم في تقييم المخزون الافتتاحي باستخدام سياسات معتمدة.</td></tr>
+        <tr><td>محرك الترحيل</td><td>بناء دفعات ترحيل ثابتة جاهزة للاستيراد إلى ERP.</td></tr>
+        <tr><td>محرك التحويل</td><td>تحويل البيانات المعتمدة إلى مخطط الـ ERP المستهدف دون تعديل المصدر.</td></tr>
+        <tr><td>محرك النسخ الاحتياطي</td><td>إنشاء نسخ مجدولة وعند الطلب لضمان الاسترداد.</td></tr>
+      </table>
+    </section>
+
+    <!-- SECTION 10 -->
+    <section>
+      <div class="eyebrow">القسم 10</div>
+      <h2 class="title">نظام ERP المدعوم</h2>
+      <p class="subtitle">EFS مستقل عن أي ERP؛ منهجية الاعتماد ثابتة بغض النظر عن النظام المستهدف.</p>
+
+      <div class="grid">
+        <div class="box">
+          <h3>ERP مؤسسي</h3>
+          <ul>
+            <li>SAP S/4HANA</li>
+            <li>Oracle ERP Cloud</li>
+            <li>Microsoft Dynamics 365</li>
+          </ul>
+        </div>
+
+        <div class="box">
+          <h3>ERP مفتوح المصدر</h3>
+          <ul>
+            <li>ERPNext</li>
+            <li>Odoo</li>
+            <li>InvoFlow Enterprise</li>
+          </ul>
+        </div>
+
+        <div class="box">
+          <h3>التكامل</h3>
+          <ul>
+            <li>REST APIs</li>
+            <li>تصدير JSON</li>
+            <li>تصدير CSV</li>
+            <li>خرائط الموصلات</li>
+            <li>واجهات ERP مخصصة</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>مبدأ البنية</h3>
+        <p style="font-size:18px;text-align:center;font-weight:700">مجموعة بيانات معتمدة واحدة. أهداف ERP متعددة. صفر قفل مورد.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 11 -->
+    <section>
+      <div class="eyebrow">القسم 11</div>
+      <h2 class="title">قيمة العمل</h2>
+      <p class="subtitle">نتائج قابلة للقياس تهم التنفيذيين والمالية.</p>
+
+      <div class="grid">
+        <div class="box">
+          <h3>تقليل مخاطر بدء التشغيل</h3>
+          <p>اعتماد كل سجل يقلل من المفاجآت عند القطع ويخفض تكاليف الإصلاح بعد الإطلاق.</p>
+        </div>
+
+        <div class="box">
+          <h3>خفض تكلفة التنفيذ</h3>
+          <p>نقل الجهد من التنظيف التفاعلي إلى عملية اعتماد محكومة يقلل ساعات الاستشارات ويعجل تحقيق القيمة.</p>
+        </div>
+
+        <div class="box">
+          <h3>قابلية التدقيق والامتثال</h3>
+          <p>دفعات ترحيل ثابتة وسجلات تدقيق كاملة توفر أدلة للضوابط الداخلية والتقارير التنظيمية.</p>
+        </div>
+
+        <div class="box">
+          <h3>ثقة الإدارة</h3>
+          <p>لوحات قيادة واضحة وسير عمل اعتمادي وتوقيع المالية يمنحون ضماناً على مستوى المجلس.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 12 -->
+    <section>
+      <div class="eyebrow">القسم 12</div>
+      <h2 class="title">الموقع التنافسي</h2>
+      <p class="subtitle">مكان EFS في السوق ولماذا يتفوق.</p>
+
+      <div class="card">
+        <h3>ملخص الموقع</h3>
+        <p>EFS منصة محايدة للبائع تسبق أدوات ترحيل البائعين ومشاريع التنظيف اليدوية، وتوفر خط أنابيب محكوم وقابل للتدقيق يصبح أصلًا مؤسسيًا.</p>
+
+        <table>
+          <tr><th>المنافس</th><th>كيف يختلف EFS</th></tr>
+          <tr><td>تنظيف استشاري يدوي</td><td>سير عمل متكرر وقابل للتدقيق مقابل إصلاح لمرة واحدة.</td></tr>
+          <tr><td>أدوات ترحيل البائع</td><td>محايد للبائع؛ يجهز بيانات معتمدة لأي هدف ERP.</td></tr>
+          <tr><td>أدوات جودة بيانات نقطية</td><td>يركز على الاعتماد والحوكمة عبر دورة الترحيل بأكملها.</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 13 -->
+    <section>
+      <div class="eyebrow">القسم 13</div>
+      <h2 class="title">خارطة طريق المنتج</h2>
+      <p class="subtitle">القدرات المخطط إطلاقها لزيادة القيمة واعتماد المؤسسات.</p>
+
+      <div class="card">
+        <table>
+          <tr><th>الزمن</th><th>التسليم المخطط</th><th>الأثر التجاري</th></tr>
+          <tr><td>الربع الرابع 2026</td><td>موصلات Power BI / Tableau</td><td>لوحات تنفيذية لمؤشرات الاعتماد وسجلات التدقيق.</td></tr>
+          <tr><td>الربع الأول 2027</td><td>مستشار تكلفة بالذكاء الاصطناعي</td><td>توصيات تسعير تلقائية لتسريع موافقات المالية.</td></tr>
+          <tr><td>الربع الثاني 2027</td><td>ثبات دفعات الترحيل عبر البلوك تشين</td><td>دليل مقاوم للتلاعب للصناعات المنظمة.</td></tr>
+          <tr><td>الربع الثالث 2027</td><td>قوالب صناعية</td><td>سير عمل جاهز للتصنيع والتجزئة واللوجستيات لتسريع النشر.</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 14 -->
+    <section>
+      <div class="eyebrow">القسم 14</div>
+      <h2 class="title">عن المؤلف</h2>
+      <p class="subtitle">المؤهلات والخبرة التي تبني المصداقية.</p>
+
+      <div class="card">
+        <h3>روماني فايق عشمان</h3>
+        <p>محترف عمليات وسلاسل توريد بخبرة تزيد عن 15 عاماً في عمليات المستودعات وتنفيذ أنظمة ERP وحوكمة البيانات. مؤسس ومهندس حلول تكامل ERP ومنهجيات ما قبل الاعتماد.</p>
+      </div>
+    </section>
+
+    <!-- SECTION 15 -->
+    <section>
+      <div class="eyebrow">القسم 15</div>
+      <h2 class="title">معلومات الاتصال</h2>
+      <p class="subtitle">كيفية التواصل لطلب عرض توضيحي أو تجربة أو اتفاقية مؤسسية.</p>
+
+      <div class="card">
+       <p><strong>Email</strong>: <a href="mailto:romanyfayek9@gmail.com">romanyfayek9@gmail.com</a></p>
+        <p><strong>LinkedIn</strong>: <a href="https://www.linkedin.com/in/romany-fayek-9a82319a" target="_blank" rel="noopener">linkedin.com/in/romanyfayek</a></p>
+        <p><strong>GitHub</strong>: <a href="https://romanyfayek9-sudo.github.io/erp-demo-suite/" target="_blank" rel="noopener">github.com/romanyfayek9-sudo</a></p>
+        <p><strong>Phone</strong>: <a href="tel:+201201230707">+20 120 123 0707</a></p>
+      </div>
+    </section>
+
+    <!-- FINAL -->
+    <section>
+      <div class="eyebrow">الختام</div>
+      <h2 class="title">الصفحة الختامية للمؤسسة</h2>
+      <p class="subtitle">بيان ختامي تنفيذي موجز ودعوة لاتخاذ إجراء.</p>
+
+      <div class="card">
+        <p style="font-size:16px;line-height:1.7;">ERP Foundation Suite™ ليست مجرد أداة ترحيل؛ إنها منهجية تضع الحوكمة أولاً لتحويل مشاريع الجداول غير المؤكدة إلى ترحيلات قابلة للتدقيق ومعتمدة من المالية. <strong>مجموعة بيانات معتمدة واحدة</strong> تضمن نتائج متسقة عبر أهداف ERP متعددة مع القضاء على قفل المورد وتقليل مخاطر بدء التشغيل.</p>
+
+        <div style="text-align:center;margin-top:18px">
+          <p style="font-weight:700;font-size:18px;color:var(--accent)">مجموعة بيانات معتمدة واحدة. أهداف ERP متعددة. صفر قفل مورد.</p>
+        </div>
+
+        <div class="cta-row">
+          <a class="cta demo" href="mailto:romanyfayek9@gmail.com">جدولة عرض توضيحي</a>
+          <a class="cta pilot" href="#">طلب تجربة</a>
+          <a class="cta license" href="#">ترخيص مؤسسي</a>
+        </div>
+
+        <p class="footer-small" style="margin-top:14px;text-align:center">للاستفسارات المؤسسية، تواصل مع المؤلف على <a href="mailto:romanyfayek9@gmail.com">romanyfayek9@gmail.com</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer band (full width blue background) -->
+  <div class="band" role="contentinfo" aria-label="Footer band" style="margin-top:28px;">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <h2>ERP Foundation Suite™</h2>
+        <p>Build trust before Go-Live. Certify your data, protect your project, and deliver predictable ERP outcomes.</p>
+      </div>
+
+      <div class="footer-cta" role="group" aria-label="Footer actions">
+        <a href="mailto:romanyfayek9@gmail.com">Contact</a>
+        <a href="https://www.linkedin.com/in/romany-fayek-9a82319a" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+
+    <div style="text-align:center;color:#d4d9e1;padding-bottom:18px;padding-top:6px;">© 2026 ERP Foundation Suite. All rights reserved.</div>
+  </div>
+
+</body>
+</html>
